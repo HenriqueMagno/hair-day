@@ -28,7 +28,7 @@ form.onsubmit = async (event) => {
         const [hour] = hourSelected.innerText.split(":")
         const when = dayjs(selectedDate.value).add(hour, "hour")
 
-        const id = new Date().getTime()
+        const id = String(new Date().getTime())
         await scheduleNew({
             id,
             name,

@@ -4,6 +4,16 @@ Aplicação web para agendamento de atendimentos em uma barbearia/salão. Permit
 
 Projeto desenvolvido durante a formação da [Rocketseat](https://www.rocketseat.com.br/), construído do zero para praticar JavaScript moderno, manipulação do DOM, consumo de API e configuração de bundler.
 
+## Preview
+
+**Selecionando data e horário para um novo agendamento**
+
+![Tela de agendamento com o horário das 21:00 selecionado](src/assets/I.png)
+
+**Agendamento criado e listado no período da noite**
+
+![Agendamento de Henrique Magno às 21:00 exibido no período da noite](src/assets/II.png)
+
 ## Funcionalidades
 
 - Selecionar a data do atendimento (datas passadas são bloqueadas)
@@ -31,7 +41,7 @@ hair-day/
 ├── webpack.config.js
 └── src/
     ├── main.js            # ponto de entrada da aplicação
-    ├── assets/            # ícones e imagens (SVG)
+    ├── assets/            # ícones (SVG) e screenshots do README
     ├── libs/              # configuração do Day.js
     ├── styles/            # arquivos CSS
     ├── utils/             # horários de funcionamento
